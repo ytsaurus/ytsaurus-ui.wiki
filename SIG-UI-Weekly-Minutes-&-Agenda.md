@@ -1,6 +1,29 @@
-## Feb 15th (agenda)
+## Feb 29th
 
-- @zlobober: Pluggable type handlers.
+Agenda:
+- Design of token management
+
+Lots of QT-related issues:
+- https://github.com/ytsaurus/ytsaurus-ui/issues/370
+- https://github.com/ytsaurus/ytsaurus-ui/issues/369
+- https://github.com/ytsaurus/ytsaurus-ui/issues/368
+- https://github.com/ytsaurus/ytsaurus-ui/issues/267
+
+## Feb 22nd
+
+(skipped due to Nebius-side guys absence)
+
+## Feb 15th 
+
+DataLens integration within Nebius:
+- Victor Rozaev asked lots of questions about UI pluggability, code organization and build system
+- Evgeniy bumps the design question with the designer
+
+Query tracker:
+- ACO management is merged, hooray
+
+Multicluster login:
+- log-off button must log off everywhere, not the particular cluster
 
 ## Feb 8th
 
