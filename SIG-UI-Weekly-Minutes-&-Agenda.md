@@ -1,22 +1,23 @@
 ## March 7th
 
 Agenda:
-— Discuss screen of design for token management after last call
-— Status and plans
+- Discuss screen of design for token management after last call
+- Status and plans
 
 Took in backlog for this week on Ya side:
-— Errors in QT
+- Errors in QT
 
 Took in backlog for this week on Nebius side:
-— Bug with UTF-8 https://github.com/ytsaurus/ytsaurus-ui/issues/405
-— Run&Validate https://github.com/ytsaurus/ytsaurus-ui/issues/370
-— Bug https://github.com/ytsaurus/ytsaurus-ui/issues/368
-— After that will improve table https://github.com/ytsaurus/ytsaurus-ui/issues/301
+- Bug with UTF-8 https://github.com/ytsaurus/ytsaurus-ui/issues/405
+- Run&Validate https://github.com/ytsaurus/ytsaurus-ui/issues/370
+- Bug https://github.com/ytsaurus/ytsaurus-ui/issues/368
+- After that will improve table https://github.com/ytsaurus/ytsaurus-ui/issues/301
 
-— Move ACO will be done after re-disgn https://github.com/ytsaurus/ytsaurus-ui/issues/395 
+Descions
+- Move ACO will be done after re-disgn https://github.com/ytsaurus/ytsaurus-ui/issues/395 
 
 New issues
-— cluster_name field to YQL query https://github.com/ytsaurus/ytsaurus/issues/425
+- cluster_name field to YQL query https://github.com/ytsaurus/ytsaurus/issues/425
 
 ## Feb 29th
 
