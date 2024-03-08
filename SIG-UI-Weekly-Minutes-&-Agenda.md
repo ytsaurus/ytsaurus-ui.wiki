@@ -1,7 +1,7 @@
 ## March 7th
 
 Agenda:
-- Discuss screen of design for token management after last call
+— Discuss screen of design for token management after last call
 — Status and plans
 
 Took in backlog for this week on Ya side:
