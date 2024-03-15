@@ -1,3 +1,22 @@
+## March 15th
+- Decided to make a 3 random symbols for token add new name filed: ytct-……………ran (public random symbols), remove hash, create an issue for @AlexGaev
+— Add Are you sure for token delete (create issue)
+— Check bug with revoke token is available for large amount of time (create issue)
+- For errors in QT add copy and attributes  https://github.com/ytsaurus/ytsaurus-ui/issues/409
+— Errors in QT: Add underline in Monaco when scroll to error (create issue)
+— Research errors in QT look who it looks in other Engines (create issue)
+- Bug https://github.com/ytsaurus/ytsaurus-ui/issues/368
+— Table redesign https://github.com/ytsaurus/ytsaurus-ui/issues/301 (@Vitalii Schevchenko)
+
+
+**In progress**
+- Bug with UTF-8 https://github.com/ytsaurus/ytsaurus-ui/issues/405
+- Run&Validate https://github.com/ytsaurus/ytsaurus-ui/issues/370
+— Unify GET requests for JSON (add comment to issue)  https://github.com/ytsaurus/ytsaurus-ui/issues/405
+@Vitalii Schevchenko
+
+
+
 ## March 7th
 
 Agenda:
