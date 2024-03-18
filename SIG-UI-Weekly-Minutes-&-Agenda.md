@@ -1,10 +1,10 @@
 ## March 15th
-- Decided to make a 3 random symbols for token add new name filed: ytct-……………ran (public random symbols), remove hash, create an issue for @AlexGaev
-- Add Are you sure for token delete (create issue)
-- Check bug with revoke token is available for large amount of time (create issue)
-- For errors in QT add copy and attributes  https://github.com/ytsaurus/ytsaurus-ui/issues/409
-- Errors in QT: Add underline in Monaco when scroll to error (create issue)
-- Research errors in QT look who it looks in other Engines (create issue)
+- Decided to make a 3 random symbols for token add new name filed: ytct-……………ran (public random symbols) https://github.com/ytsaurus/ytsaurus/issues/413
+- Add Are you sure for token delete (https://github.com/ytsaurus/ytsaurus-ui/issues/241#issuecomment-2003635819)
+- Check bug with revoke token is available for large amount of time (https://github.com/ytsaurus/ytsaurus/issues/468)
+- For errors in QT add copy and attributes  https://github.com/ytsaurus/ytsaurus-ui/pull/409#issuecomment-2003649584
+- Errors in QT: Add underline in Monaco when scroll to error (https://github.com/ytsaurus/ytsaurus-ui/issues/419)
+- Research errors in QT look how it looks in other Engines (https://github.com/ytsaurus/ytsaurus-ui/issues/419)
 - Bug https://github.com/ytsaurus/ytsaurus-ui/issues/368
 - Table redesign https://github.com/ytsaurus/ytsaurus-ui/issues/301 (@Vitalii Schevchenko)
 
