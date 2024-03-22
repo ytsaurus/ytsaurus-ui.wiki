@@ -1,12 +1,34 @@
 ## March 22th
 Task updates and statuses 
 
+Decided to make a meeting about creating view (saved queries) to clarify scenarios (@rbunin) 
+
+New tasks
+https://github.com/ytsaurus/ytsaurus-ui/issues/421
+https://github.com/ytsaurus/ytsaurus-ui/issues/422
+https://github.com/ytsaurus/ytsaurus-ui/issues/434
+
+In progress
+- Wait for review https://github.com/ytsaurus/ytsaurus/issues/413
+- Add Are you sure for token delete (https://github.com/ytsaurus/ytsaurus-ui/issues/241#issuecomment-2003635819)
+- Check bug with revoke token is available for large amount of time (https://github.com/ytsaurus/ytsaurus/issues/468)
+- Bug https://github.com/ytsaurus/ytsaurus-ui/issues/368
+- Bug with UTF-8 https://github.com/ytsaurus/ytsaurus-ui/issues/405
+
+
+Done
+- For errors in QT add copy and attributes  https://github.com/ytsaurus/ytsaurus-ui/pull/409#issuecomment-2003649584
+- Errors in QT: Add underline in Monaco when scroll to error (https://github.com/ytsaurus/ytsaurus-ui/issues/419)
+- Table redesign https://github.com/ytsaurus/ytsaurus-ui/issues/301 (@Vitalii Schevchenko)
+- Run&Validate https://github.com/ytsaurus/ytsaurus-ui/issues/370
+- Table redesign https://github.com/ytsaurus/ytsaurus-ui/issues/301 (@Vitalii Schevchenko) добавить типы данных для статистик
+
+
 ## March 15th
 - Decided to make a 3 random symbols for token add new name filed: ytct-……………ran (public random symbols) https://github.com/ytsaurus/ytsaurus/issues/413
 - Add Are you sure for token delete (https://github.com/ytsaurus/ytsaurus-ui/issues/241#issuecomment-2003635819)
 - Check bug with revoke token is available for large amount of time (https://github.com/ytsaurus/ytsaurus/issues/468)
-- For errors in QT add copy and attributes  https://github.com/ytsaurus/ytsaurus-ui/pull/409#issuecomment-2003649584
-- Errors in QT: Add underline in Monaco when scroll to error (https://github.com/ytsaurus/ytsaurus-ui/issues/419)
+
 - Research errors in QT look how it looks in other Engines (https://github.com/ytsaurus/ytsaurus-ui/issues/419)
 - Bug https://github.com/ytsaurus/ytsaurus-ui/issues/368
 - Table redesign https://github.com/ytsaurus/ytsaurus-ui/issues/301 (@Vitalii Schevchenko)
