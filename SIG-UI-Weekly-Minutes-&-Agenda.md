@@ -7,6 +7,7 @@ New tasks
 https://github.com/ytsaurus/ytsaurus-ui/issues/421
 https://github.com/ytsaurus/ytsaurus-ui/issues/422
 https://github.com/ytsaurus/ytsaurus-ui/issues/434
+https://github.com/ytsaurus/ytsaurus-ui/issues/256
 
 In progress
 - Wait for review https://github.com/ytsaurus/ytsaurus/issues/413
