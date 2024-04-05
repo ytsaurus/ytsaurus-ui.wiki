@@ -1,3 +1,26 @@
+## April 5th
+Task updates and statuses 
+
+New tasks
+@ma-efremoff will check it and provide more info https://github.com/ytsaurus/ytsaurus-ui/issues/460 
+@rbunin will determin requirments and design — https://github.com/ytsaurus/ytsaurus-ui/issues/256
+@AMRivkin will find out about design recourses for task https://github.com/ytsaurus/ytsaurus-ui/issues/434
+
+
+New tasks for next sprint
+— @SimbiozizV https://github.com/ytsaurus/ytsaurus-ui/issues/421
+— @vitshev https://github.com/ytsaurus/ytsaurus-ui/issues/422
+
+In progress
+- Discussed and decided to decode UTF-8 in errors UTF-8 on UI side https://github.com/ytsaurus/ytsaurus-ui/issues/405
+- Wait for review https://github.com/ytsaurus/ytsaurus/issues/413
+- Add Are you sure for token delete (https://github.com/ytsaurus/ytsaurus-ui/issues/241#issuecomment-2003635819)
+- Check bug with revoke token is available for large amount of time (https://github.com/ytsaurus/ytsaurus/issues/468)
+
+Done
+- Bug https://github.com/ytsaurus/ytsaurus-ui/issues/368
+
+
 ## March 22th
 Task updates and statuses 
 
