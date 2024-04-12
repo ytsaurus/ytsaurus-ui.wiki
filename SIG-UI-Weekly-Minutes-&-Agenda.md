@@ -1,8 +1,28 @@
+## April 12th|
+
+New Tasks
+— https://github.com/ytsaurus/ytsaurus-ui/issues/471 @vitshev
+— @rbunin Create Issue for providing custom permissions list for different objects
+— @AMRivkin Prepare plans and present them next Friday.
+
+In progress
+- Wait for review UTF-8 in errors UTF-8 on UI side https://github.com/ytsaurus/ytsaurus-ui/issues/405
+- Wait for review https://github.com/ytsaurus/ytsaurus/issues/413
+- Wait for Review → Change UI  Add Are you sure for token delete (https://github.com/ytsaurus/ytsaurus-ui/issues/241#issuecomment-2003635819)
+- Check bug with revoke token is available for large amount of time (https://github.com/ytsaurus/ytsaurus/issues/468)
+
+Wait
+— @SimbiozizV https://github.com/ytsaurus/ytsaurus-ui/issues/421
+
+Done
+— @vitshev https://github.com/ytsaurus/ytsaurus-ui/issues/422
+— @ma-efremoff will check it and provide more info https://github.com/ytsaurus/ytsaurus-ui/issues/460 
+
+
 ## April 5th
 Task updates and statuses 
 
 New tasks
-@ma-efremoff will check it and provide more info https://github.com/ytsaurus/ytsaurus-ui/issues/460 
 @rbunin will determin requirments and design — https://github.com/ytsaurus/ytsaurus-ui/issues/256
 @AMRivkin will find out about design recourses for task https://github.com/ytsaurus/ytsaurus-ui/issues/434
 
