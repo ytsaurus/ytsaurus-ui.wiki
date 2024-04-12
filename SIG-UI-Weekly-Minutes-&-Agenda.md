@@ -1,9 +1,9 @@
 ## April 12th|
 
 New Tasks
-— https://github.com/ytsaurus/ytsaurus-ui/issues/471 @vitshev
-— @rbunin Create Issue for providing custom permissions list for different objects
-— @AMRivkin Prepare plans and present them next Friday.
+- https://github.com/ytsaurus/ytsaurus-ui/issues/471 @vitshev
+- @rbunin Create Issue for providing custom permissions list for different objects
+- @AMRivkin Prepare plans and present them next Friday.
 
 In progress
 - Wait for review UTF-8 in errors UTF-8 on UI side https://github.com/ytsaurus/ytsaurus-ui/issues/405
@@ -15,8 +15,8 @@ Wait
 — @SimbiozizV https://github.com/ytsaurus/ytsaurus-ui/issues/421
 
 Done
-— @vitshev https://github.com/ytsaurus/ytsaurus-ui/issues/422
-— @ma-efremoff will check it and provide more info https://github.com/ytsaurus/ytsaurus-ui/issues/460 
+- @vitshev https://github.com/ytsaurus/ytsaurus-ui/issues/422
+- @ma-efremoff will check it and provide more info https://github.com/ytsaurus/ytsaurus-ui/issues/460 
 
 
 ## April 5th
