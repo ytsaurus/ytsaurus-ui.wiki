@@ -1,3 +1,19 @@
+## April 19th
+
+New Tasks
+- Update UI-kit to v.6 https://github.com/ytsaurus/ytsaurus-ui/issues/502
+- https://github.com/ytsaurus/ytsaurus-ui/issues/421 Left
+- https://github.com/ytsaurus/ytsaurus-ui/issues/490 [vitshev](https://github.com/vitshev)
+- https://github.com/ytsaurus/ytsaurus-ui/issues/496 Left (issue unipik)
+- https://github.com/ytsaurus/ytsaurus-ui/issues/489 Right
+
+InProgress
+- Check bug with revoke token is available for large amount of time (https://github.com/ytsaurus/ytsaurus/issues/468)
+
+Done
+- Wait for review UTF-8 in errors UTF-8 on UI side https://github.com/ytsaurus/ytsaurus-ui/issues/405
+- https://github.com/ytsaurus/ytsaurus-ui/issues/471 @vitshev
+
 ## April 12th
 
 **New Tasks**
