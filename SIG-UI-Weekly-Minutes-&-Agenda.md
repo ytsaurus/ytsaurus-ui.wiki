@@ -1,14 +1,29 @@
+## April 26th
+
+New Tasks
+— https://github.com/ytsaurus/ytsaurus-ui/issues/509 check version
+— https://github.com/ytsaurus/ytsaurus-ui/issues/511 describe what are going to do and no refresh
+— https://github.com/ytsaurus/ytsaurus-ui/issues/516 update to latest version[vitshev](https://github.com/vitshev)
+— https://github.com/ytsaurus/ytsaurus-ui/issues/517 wait for redesign
+
+Wait
+- Update UI-kit to v.6 https://github.com/ytsaurus/ytsaurus-ui/issues/502
+- https://github.com/ytsaurus/ytsaurus-ui/issues/489
+- https://github.com/ytsaurus/ytsaurus-ui/issues/421 - find out when new table are going to be in open source.
+
+Almost Done
+- Check bug with revoke token is available for large amount of time (https://github.com/ytsaurus/ytsaurus/issues/468)
+- https://github.com/ytsaurus/ytsaurus-ui/issues/490 [vitshev](https://github.com/vitshev)
+
 ## April 19th
 
 New Tasks
 - Update UI-kit to v.6 https://github.com/ytsaurus/ytsaurus-ui/issues/502
-- https://github.com/ytsaurus/ytsaurus-ui/issues/421 Left
+- https://github.com/ytsaurus/ytsaurus-ui/issues/421
 - https://github.com/ytsaurus/ytsaurus-ui/issues/490 [vitshev](https://github.com/vitshev)
-- https://github.com/ytsaurus/ytsaurus-ui/issues/496 Left (issue unipik)
-- https://github.com/ytsaurus/ytsaurus-ui/issues/489 Right
+- https://github.com/ytsaurus/ytsaurus-ui/issues/496 
 
 InProgress
-- Check bug with revoke token is available for large amount of time (https://github.com/ytsaurus/ytsaurus/issues/468)
 
 Done
 - Wait for review UTF-8 in errors UTF-8 on UI side https://github.com/ytsaurus/ytsaurus-ui/issues/405
