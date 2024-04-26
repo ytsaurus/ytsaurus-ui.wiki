@@ -1,10 +1,10 @@
 ## April 26th
 
 New Tasks
-— https://github.com/ytsaurus/ytsaurus-ui/issues/509 check version
-— https://github.com/ytsaurus/ytsaurus-ui/issues/511 describe what are going to do and no refresh
-— https://github.com/ytsaurus/ytsaurus-ui/issues/516 update to latest version[vitshev](https://github.com/vitshev)
-— https://github.com/ytsaurus/ytsaurus-ui/issues/517 wait for redesign
+- https://github.com/ytsaurus/ytsaurus-ui/issues/509 check version
+- https://github.com/ytsaurus/ytsaurus-ui/issues/511 describe what are going to do and no refresh
+- https://github.com/ytsaurus/ytsaurus-ui/issues/516 update to latest version[vitshev](https://github.com/vitshev)
+- https://github.com/ytsaurus/ytsaurus-ui/issues/517 wait for redesign
 
 Wait
 - Update UI-kit to v.6 https://github.com/ytsaurus/ytsaurus-ui/issues/502
