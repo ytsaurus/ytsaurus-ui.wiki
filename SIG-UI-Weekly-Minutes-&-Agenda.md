@@ -1,3 +1,22 @@
+## May 17th
+
+New Tasks
+- https://github.com/ytsaurus/ytsaurus-ui/issues/511 
+— https://github.com/ytsaurus/ytsaurus-ui/issues/533 
+— https://github.com/ytsaurus/ytsaurus-ui/issues/534 Ask issuer for data
+
+Wait
+— https://github.com/ytsaurus/ytsaurus-ui/issues/529
+— https://github.com/ytsaurus/ytsaurus/issues/551
+— https://github.com/ytsaurus/ytsaurus-ui/issues/528
+- Update UI-kit to v.6 https://github.com/ytsaurus/ytsaurus-ui/issues/502
+- https://github.com/ytsaurus/ytsaurus-ui/issues/489
+- https://github.com/ytsaurus/ytsaurus-ui/issues/421 - find out when new table are going to be in open source.
+
+Done
+- Check bug with revoke token is available for large amount of time (https://github.com/ytsaurus/ytsaurus/issues/468)
+- https://github.com/ytsaurus/ytsaurus-ui/issues/490 [vitshev](https://github.com/vitshev)
+
 ## April 26th
 
 New Tasks
