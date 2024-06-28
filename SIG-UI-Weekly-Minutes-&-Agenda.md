@@ -1,3 +1,23 @@
+## June 28th
+
+New Tasks
+- https://github.com/ytsaurus/ytsaurus-ui/issues/641
+- https://github.com/ytsaurus/ytsaurus-ui/issues/633
+- https://github.com/ytsaurus/ytsaurus-ui/issues/634
+- https://github.com/ytsaurus/ytsaurus-ui/issues/636
+- https://github.com/ytsaurus/ytsaurus-ui/issues/640
+
+In progress
+- https://github.com/ytsaurus/ytsaurus-ui/issues/511
+- https://github.com/ytsaurus/ytsaurus-ui/issues/516 - status?
+
+Wait
+- https://github.com/ytsaurus/ytsaurus-ui/issues/585 - check status and why it's blocked
+- https://github.com/ytsaurus/ytsaurus-ui/issues/528
+In ~1 week - Update UI-kit to v.6 https://github.com/ytsaurus/ytsaurus-ui/issues/502
+- https://github.com/ytsaurus/ytsaurus-ui/issues/489
+In a couple of months - https://github.com/ytsaurus/ytsaurus-ui/issues/421 - find out when new table are going to be in open source.
+
 ## June 14th
 
 New Tasks
