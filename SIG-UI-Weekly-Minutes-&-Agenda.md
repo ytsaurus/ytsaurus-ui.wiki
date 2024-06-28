@@ -6,6 +6,7 @@ New Tasks
 - https://github.com/ytsaurus/ytsaurus-ui/issues/634
 - https://github.com/ytsaurus/ytsaurus-ui/issues/636
 - https://github.com/ytsaurus/ytsaurus-ui/issues/640
+- https://github.com/ytsaurus/ytsaurus-ui/issues/436
 
 In progress
 - https://github.com/ytsaurus/ytsaurus-ui/issues/511
