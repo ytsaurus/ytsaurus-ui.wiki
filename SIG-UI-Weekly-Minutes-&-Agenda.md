@@ -1,3 +1,15 @@
+## July 12th
+
+New Tasks
+- https://github.com/ytsaurus/ytsaurus-ui/issues/642
+- https://github.com/ytsaurus/ytsaurus-ui/issues/659
+- https://github.com/ytsaurus/ytsaurus-ui/issues/655
+
+In progress
+- https://github.com/ytsaurus/ytsaurus-ui/issues/511
+
+In a couple of months - https://github.com/ytsaurus/ytsaurus-ui/issues/421 - find out when new table are going to be in open source.
+
 ## June 28th
 
 New Tasks
