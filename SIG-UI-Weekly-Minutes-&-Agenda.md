@@ -1,3 +1,12 @@
+## Aug 9th
+
+New Tasks
+- https://github.com/ytsaurus/ytsaurus-ui/issues/712
+- https://github.com/ytsaurus/ytsaurus-ui/issues/710
+- https://github.com/ytsaurus/ytsaurus-ui/issues/705
+- https://github.com/ytsaurus/ytsaurus-ui/issues/704
+- https://github.com/ytsaurus/ytsaurus-ui/issues/702
+
 ## July 26th
 
 New Tasks
