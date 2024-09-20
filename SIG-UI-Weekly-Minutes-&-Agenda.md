@@ -1,11 +1,23 @@
+## Sep 20th
+
+New Tasks
+- https://github.com/ytsaurus/ytsaurus-ui/issues/778
+- https://github.com/ytsaurus/ytsaurus-ui/issues/776
+- https://github.com/ytsaurus/ytsaurus-ui/issues/775
+- https://github.com/ytsaurus/ytsaurus-ui/issues/774
+- https://github.com/ytsaurus/ytsaurus-ui/issues/773
+- https://github.com/ytsaurus/ytsaurus-ui/issues/768
+- https://github.com/ytsaurus/ytsaurus-ui/issues/749
+- https://github.com/ytsaurus/ytsaurus-ui/issues/745
+
+Discussed
+1. We probably need to run e2e tests via docker container (in order to have same environment for all test runs)
+2. We need to fix logs for axios requests
+
 ## Aug 23th
 
 New Tasks
 - https://github.com/ytsaurus/ytsaurus-ui/issues/721
-
-In progress
-- https://github.com/ytsaurus/ytsaurus-ui/issues/710
-- https://github.com/ytsaurus/ytsaurus-ui/issues/704
 
 Done
 - https://github.com/ytsaurus/ytsaurus-ui/issues/712
