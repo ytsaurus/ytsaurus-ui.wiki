@@ -1,3 +1,11 @@
+## Oct 4th
+New Tasks
+- https://github.com/ytsaurus/ytsaurus-ui/issues/783 - we need discuss this FR, might be useful
+- https://github.com/ytsaurus/ytsaurus-ui/issues/784
+- https://github.com/ytsaurus/ytsaurus-ui/issues/785 - need research, will discuss on next SIG UI
+- https://github.com/ytsaurus/ytsaurus-ui/issues/790 
+- https://github.com/ytsaurus/ytsaurus-ui/issues/796
+
 ## Sep 20th
 
 New Tasks
