@@ -1,3 +1,12 @@
+## Oct 18th
+New Tasks
+- https://github.com/ytsaurus/ytsaurus-ui/issues/820
+
+Work in progress
+- https://github.com/ytsaurus/ytsaurus-ui/issues/814 assigned to @vrozaev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/633 assigned to @vrozaev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/784 assigned to @flunt1k, need to update details 
+
 ## Oct 4th
 New Tasks
 - https://github.com/ytsaurus/ytsaurus-ui/issues/783 - we need discuss this FR, might be useful
