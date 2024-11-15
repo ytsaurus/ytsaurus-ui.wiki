@@ -1,3 +1,12 @@
+## Nov 15th
+
+New Tasks
+- https://github.com/ytsaurus/ytsaurus-ui/issues/853
+
+Work in progress
+- https://github.com/ytsaurus/ytsaurus-ui/issues/634 @vrozaev will try to implement feature until next meeting.
+- https://github.com/ytsaurus/ytsaurus-ui/issues/853 @vrozaev will try to implement feature until next meeting.
+
 ## Nov 1th
 
 New Tasks
