@@ -1,4 +1,19 @@
+## Dec 13th
+
+New Tasks
+- https://github.com/ytsaurus/ytsaurus-ui/issues/897
+- https://github.com/ytsaurus/ytsaurus-ui/issues/914
+
+Work in progress
+- https://github.com/ytsaurus/ytsaurus-ui/issues/775 @vrozaev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/704 @vrozaev
+
+Done
+- https://github.com/ytsaurus/ytsaurus-ui/issues/773 @flunt1k
+- https://github.com/ytsaurus/ytsaurus-ui/issues/776 @flunt1k
+
 ## Nov 29th
+
 New Tasks
 - https://github.com/ytsaurus/ytsaurus-ui/issues/869
 - https://github.com/ytsaurus/ytsaurus-ui/issues/879
