@@ -1,3 +1,9 @@
+## Jan 24th
+
+Agenda
+- Discuss SSO Auth and csrf token
+- Discuss logo customisation
+
 ## Dec 13th
 
 New Tasks
