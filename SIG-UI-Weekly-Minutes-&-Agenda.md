@@ -3,6 +3,7 @@
 Agenda
 - Discuss SSO Auth and csrf token
 - Discuss logo customisation
+- Nodejs 18 end of life (2025-04-30) link https://github.com/nodejs/Release?tab=readme-ov-file#release-schedule
 
 ## Dec 13th
 
