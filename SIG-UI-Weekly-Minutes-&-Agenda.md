@@ -1,9 +1,29 @@
+## Feb 7th
+Agenda
+- Discuss reproduce of https://github.com/ytsaurus/ytsaurus-ui/issues/640
+- Discuss progress of new nodejs image
+
+
+
 ## Jan 24th
 
-Agenda
-- Discuss SSO Auth and csrf token
-- Discuss logo customisation
-- Nodejs 18 end of life (2025-04-30) link https://github.com/nodejs/Release?tab=readme-ov-file#release-schedule
+### Agenda
+### SSO Auth and csrf token
+Discussed, and created an [issue](https://github.com/ytsaurus/ytsaurus-ui/issues/958). 
+### Logo customisation 
+ytsaurus is a brand, we don't want to provide a way to customise UI.
+### Nodejs 18 end of life (2025-04-30)
+We are going to switch to ubuntu image in Q1, will keep put that on agenda until it's done.
+
+New Tasks
+- https://github.com/ytsaurus/ytsaurus-ui/issues/953 @vitslev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/938 @vitslev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/937 @vrozaev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/958 @flun1k
+
+Done
+- https://github.com/ytsaurus/ytsaurus-ui/issues/775 @vrozaev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/704 @vrozaev
 
 ## Dec 13th
 
