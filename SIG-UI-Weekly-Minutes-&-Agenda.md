@@ -19,6 +19,7 @@ New Tasks
 - https://github.com/ytsaurus/ytsaurus-ui/issues/953 @vitslev
 - https://github.com/ytsaurus/ytsaurus-ui/issues/938 @vitslev
 - https://github.com/ytsaurus/ytsaurus-ui/issues/937 @vrozaev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/959 @vrozaev
 - https://github.com/ytsaurus/ytsaurus-ui/issues/958 @flun1k
 
 Done
