@@ -3,7 +3,17 @@ Agenda
 - Discuss reproduce of https://github.com/ytsaurus/ytsaurus-ui/issues/640
 - Discuss progress of new nodejs image
 
+Task progress:
+- https://github.com/ytsaurus/ytsaurus-ui/issues/953 @vitslev - done?
+- https://github.com/ytsaurus/ytsaurus-ui/issues/938 @vitslev - done?
+- https://github.com/ytsaurus/ytsaurus-ui/issues/937 @vrozaev - done?
+- https://github.com/ytsaurus/ytsaurus-ui/issues/959 @vrozaev - partially done, should we close it and create another one?
+- https://github.com/ytsaurus/ytsaurus-ui/issues/958 @flun1k - in review.
 
+Tasks for next 2 weeks:
+- todo one
+- todo two
+- todo three
 
 ## Jan 24th
 
