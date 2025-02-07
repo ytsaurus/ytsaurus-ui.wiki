@@ -1,19 +1,25 @@
+## Feb 14th
+Agenda
+- [Quota changes limit (issue 640)](https://github.com/ytsaurus/ytsaurus-ui/issues/640). @Krock21 leaved an clear instruction with reproduce and his vision of how it should work, so we should have some final decision here.  
+- Discuss progress of new nodejs image
+
 ## Feb 7th
 Agenda
 - Discuss reproduce of https://github.com/ytsaurus/ytsaurus-ui/issues/640
 - Discuss progress of new nodejs image
+- Discuss PR https://github.com/ytsaurus/ytsaurus-ui/pull/982
 
 Task progress:
-- https://github.com/ytsaurus/ytsaurus-ui/issues/953 @vitslev - done?
-- https://github.com/ytsaurus/ytsaurus-ui/issues/938 @vitslev - done?
-- https://github.com/ytsaurus/ytsaurus-ui/issues/937 @vrozaev - done?
-- https://github.com/ytsaurus/ytsaurus-ui/issues/959 @vrozaev - partially done, should we close it and create another one?
-- https://github.com/ytsaurus/ytsaurus-ui/issues/958 @flun1k - in review.
+- https://github.com/ytsaurus/ytsaurus-ui/issues/953 @vitslev - done
+- https://github.com/ytsaurus/ytsaurus-ui/issues/938 @vitslev - done
+- https://github.com/ytsaurus/ytsaurus-ui/issues/937 @vrozaev - done
+- https://github.com/ytsaurus/ytsaurus-ui/issues/959 @vrozaev - done
+- https://github.com/ytsaurus/ytsaurus-ui/issues/958 @flun1k - in review
 
 Tasks for next 2 weeks:
-- todo one
-- todo two
-- todo three
+- https://github.com/ytsaurus/ytsaurus-ui/issues/768 - @vrozaev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/774 - @flun1k
+- https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev
 
 ## Jan 24th
 
