@@ -2,6 +2,7 @@
 Agenda
 - [Quota changes limit (issue 640)](https://github.com/ytsaurus/ytsaurus-ui/issues/640). @Krock21 leaved an clear instruction with reproduce and his vision of how it should work, so we should have some final decision here.  
 - Discuss progress of new nodejs image
+- Discuss update to uikit 7
 
 ## Feb 7th
 Agenda
