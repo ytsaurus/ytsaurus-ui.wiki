@@ -4,8 +4,8 @@ Agenda
 - Discuss progress of new nodejs image
 - Discuss dependency update:
   - [uikit 7](https://github.com/gravity-ui/uikit/blob/main/CHANGELOG.md#700-2025-02-04)
-  - [app-builder 0.15.0](https://github.com/gravity-ui/app-builder/blob/main/CHANGELOG.md#0160-2025-02-12), etc.
-- Discuss https://github.com/ytsaurus/ytsaurus-ui/issues/326
+  - [app-builder 0.15.0](https://github.com/gravity-ui/app-builder/blob/main/CHANGELOG.md#0160-2025-02-12)
+- [Discuss partial display of elements in query results (issue 326)](https://github.com/ytsaurus/ytsaurus-ui/issues/326)
 
 ## Feb 7th
 Agenda
