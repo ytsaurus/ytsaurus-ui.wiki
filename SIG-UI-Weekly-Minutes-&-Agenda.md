@@ -1,4 +1,18 @@
-## Feb 14th
+## March 7th
+- [Quota changes limit (issue 640)](https://github.com/ytsaurus/ytsaurus-ui/issues/640)
+  - No final decision here, @vrozaev will try to figure our details in [YT SIG] UI chat
+- **Nodejs image update**
+  - We expect that new nodejs image will be ready until end of March. @KostyaAvtushko volunteered to do this task.
+- **UIKit 7**
+  - Work in progress, no clear ETA though
+- **App builder update**
+  - Not started, probably will be started after **nodejs image update**.
+
+Task progress:
+- https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1007 - @vrozaev
+
+## Feb 21th
 Agenda
 - [Quota changes limit (issue 640)](https://github.com/ytsaurus/ytsaurus-ui/issues/640). @Krock21 leaved an clear instruction with reproduce and his vision of how it should work, so we should have some final decision here.  
 - Discuss progress of new nodejs image
