@@ -8,10 +8,12 @@ Agenda
   - Work in progress, no clear ETA though
 - **App builder update**
   - Not started, probably will be started after **nodejs image update**.
+- [User can't sort table by column if it not in table schema (issue 1007)](https://github.com/ytsaurus/ytsaurus-ui/issues/1007)
+  - Need product decision here
 
 Track tasks progress:
 - https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev
-- https://github.com/ytsaurus/ytsaurus-ui/issues/1007 - @vrozaev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1006 - @vrozaev
 
 ## Feb 21th
 Agenda
