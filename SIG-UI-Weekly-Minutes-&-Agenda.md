@@ -7,6 +7,12 @@ Agenda
   - [app-builder 0.15.0](https://github.com/gravity-ui/app-builder/blob/main/CHANGELOG.md#0160-2025-02-12)
 - Discuss [partial display of elements in query results (issue 326)](https://github.com/ytsaurus/ytsaurus-ui/issues/326) - is that still relevant?
 
+Task progress: 
+- https://github.com/ytsaurus/ytsaurus-ui/issues/958 - @flun1k - done
+- https://github.com/ytsaurus/ytsaurus-ui/issues/768 - @vrozaev - done
+- https://github.com/ytsaurus/ytsaurus-ui/issues/774 - @flun1k - done
+- https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev - in progress
+
 ## Feb 7th
 Agenda
 - Discuss reproduce of https://github.com/ytsaurus/ytsaurus-ui/issues/640
