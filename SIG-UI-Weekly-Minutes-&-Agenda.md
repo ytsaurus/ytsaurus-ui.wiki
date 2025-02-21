@@ -1,4 +1,5 @@
 ## March 7th
+Agenda
 - [Quota changes limit (issue 640)](https://github.com/ytsaurus/ytsaurus-ui/issues/640)
   - No final decision here, @vrozaev will try to figure our details in [YT SIG] UI chat
 - **Nodejs image update**
@@ -8,7 +9,7 @@
 - **App builder update**
   - Not started, probably will be started after **nodejs image update**.
 
-Task progress:
+Track tasks progress:
 - https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1007 - @vrozaev
 
