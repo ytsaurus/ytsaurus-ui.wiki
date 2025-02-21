@@ -1,5 +1,9 @@
 ## March 7th
 Agenda
+- TODO
+
+## Feb 21th
+Agenda
 - [Quota changes limit (issue 640)](https://github.com/ytsaurus/ytsaurus-ui/issues/640)
   - No final decision here, @vrozaev will try to figure our details in [YT SIG] UI chat
 - **Nodejs image update**
@@ -11,24 +15,13 @@ Agenda
 - [User can't sort table by column if it not in table schema (issue 1007)](https://github.com/ytsaurus/ytsaurus-ui/issues/1007)
   - Need product decision here
 
-Track tasks progress:
-- https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev
-- https://github.com/ytsaurus/ytsaurus-ui/issues/1006 - @vrozaev
-
-## Feb 21th
-Agenda
-- [Quota changes limit (issue 640)](https://github.com/ytsaurus/ytsaurus-ui/issues/640). @Krock21 leaved an clear instruction with reproduce and his vision of how it should work, so we should have some final decision here.  
-- Discuss progress of new nodejs image
-- Discuss dependency update:
-  - [uikit 7](https://github.com/gravity-ui/uikit/blob/main/CHANGELOG.md#700-2025-02-04)
-  - [app-builder 0.15.0](https://github.com/gravity-ui/app-builder/blob/main/CHANGELOG.md#0160-2025-02-12)
-- Discuss [partial display of elements in query results (issue 326)](https://github.com/ytsaurus/ytsaurus-ui/issues/326) - is that still relevant?
-
 Task progress: 
 - https://github.com/ytsaurus/ytsaurus-ui/issues/958 - @flun1k - done
 - https://github.com/ytsaurus/ytsaurus-ui/issues/768 - @vrozaev - done
 - https://github.com/ytsaurus/ytsaurus-ui/issues/774 - @flun1k - done
 - https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev - in progress
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1006 - @vrozaev - new
+
 
 ## Feb 7th
 Agenda
