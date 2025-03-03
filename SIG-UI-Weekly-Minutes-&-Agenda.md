@@ -6,7 +6,7 @@ Agenda
   - Still need product decision here. Any news from yandex side?
 
 Task progress: 
-- https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev - in it done?
+- https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev - is it done?
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1006 - @vrozaev - done.
 
 Tasks for next 2 weeks:
