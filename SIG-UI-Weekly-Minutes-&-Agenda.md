@@ -1,6 +1,21 @@
 ## March 7th
 Agenda
-- TODO
+- **UIKit 7**
+  - Is there any ETA now?
+- [User can't sort table by column if it not in table schema (issue 1007)](https://github.com/ytsaurus/ytsaurus-ui/issues/1007)
+  - Still need product decision here. Any news from yandex side?
+
+Task progress: 
+- https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev - in it done?
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1006 - @vrozaev - done.
+
+Tasks for next 2 weeks:
+- @vitslev, @flun1k please pick up at least 1 issue from opensource.
+
+Other topics:
+- **Nodejs image update** - check status at the end of March. 
+- **App builder update** - check status at the end of March.
+- [Quota changes limit (issue 640)](https://github.com/ytsaurus/ytsaurus-ui/issues/640) - discuss still in progress, looks like we need some group call about that, because there is no indication that we will finish discussion any time soon.
 
 ## Feb 21th
 Agenda
