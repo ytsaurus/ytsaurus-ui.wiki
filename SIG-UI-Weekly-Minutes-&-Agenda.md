@@ -5,11 +5,11 @@ Agenda
 - [User can't sort table by column if it not in table schema (issue 1007)](https://github.com/ytsaurus/ytsaurus-ui/issues/1007)
   - Still need product decision here. Any news from yandex side?
 
-Task progress: 
+Tasks: 
 - https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev - is it done?
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1006 - @vrozaev - done.
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1029 - issue from Andrey Chulkov. Are we agree that it is a valid one?
 
-Tasks for next 2 weeks:
 - @vitslev, @flun1k please pick up at least 1 issue from opensource.
 
 Other topics:
