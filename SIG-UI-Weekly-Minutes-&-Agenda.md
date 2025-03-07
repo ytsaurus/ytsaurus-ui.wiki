@@ -7,6 +7,10 @@ Agenda
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1029 - issue from Andrey Chulkov. Are we agree that it should be done?
   - before proceeding with the task, you need to discuss the SIG UI chat with the owners
 
+New tasks:
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1016
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1029
+
 Tasks progress:
 - https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev - done.
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1006 - @vrozaev - done.
@@ -14,6 +18,7 @@ Tasks progress:
 Tasks for next 2 weeks: 
 https://github.com/ytsaurus/ytsaurus-ui/issues/1026 - @flunt1k
 https://github.com/ytsaurus/ytsaurus-ui/issues/1033 - @vitshev
+https://github.com/ytsaurus/ytsaurus-ui/issues/1032 - @vrozaev
 
 Other topics:
 - **Nodejs image update** - expect to be in by the end of March. 
