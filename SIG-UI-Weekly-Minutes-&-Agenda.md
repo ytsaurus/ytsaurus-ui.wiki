@@ -1,18 +1,24 @@
 ## March 7th
 Agenda
 - **UIKit 7**
-  - Is there any ETA now?
+  - Is there any ETA now? (No ETA yet, waiting for everything to be ready in yandex's private libraries.)
 - [User can't sort table by column if it not in table schema (issue 1007)](https://github.com/ytsaurus/ytsaurus-ui/issues/1007)
-  - Still need product decision here. Any news from yandex side?
-- https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev - is it done?
-- https://github.com/ytsaurus/ytsaurus-ui/issues/1006 - @vrozaev - done.
+  - still need product decision here. Any news from yandex side? (Approved, can be done)
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1029 - issue from Andrey Chulkov. Are we agree that it should be done?
-- @vitslev, @flun1k please pick up at least 1 issue from opensource for next 2 weeks.
+  - before proceeding with the task, you need to discuss the SIG UI chat with the owners
+
+Tasks progress:
+- https://github.com/ytsaurus/ytsaurus-ui/issues/266 - @vitslev - done.
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1006 - @vrozaev - done.
+
+Tasks for next 2 weeks: 
+https://github.com/ytsaurus/ytsaurus-ui/issues/1026 - @flunt1k
+https://github.com/ytsaurus/ytsaurus-ui/issues/1033 - @vitshev
 
 Other topics:
-- **Nodejs image update** - check status at the end of March. 
-- **App builder update** - check status at the end of March.
-- [Quota changes limit (issue 640)](https://github.com/ytsaurus/ytsaurus-ui/issues/640) - discuss still in progress, looks like we need some group call about that, because there is no indication that we will finish discussion any time soon.
+- **Nodejs image update** - expect to be in by the end of March. 
+- **App builder update** - there may be a problem with statoscope, so we're waiting for feedback for now.
+- [Quota changes limit (issue 640)](https://github.com/ytsaurus/ytsaurus-ui/issues/640) - discuss still in progress, looks like we need some group call about that, because there is no indication that we will finish discussion any time soon. (@ma-effremov will answer in the issue.) 
 
 ## Feb 21th
 Agenda
