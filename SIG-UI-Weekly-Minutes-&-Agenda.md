@@ -16,9 +16,9 @@ Tasks progress:
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1006 - @vrozaev - done.
 
 Tasks for next 2 weeks: 
-https://github.com/ytsaurus/ytsaurus-ui/issues/1026 - @flunt1k
-https://github.com/ytsaurus/ytsaurus-ui/issues/1033 - @vitshev
-https://github.com/ytsaurus/ytsaurus-ui/issues/1032 - @vrozaev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1026 - @flunt1k
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1033 - @vitshev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1032 - @vrozaev
 
 Other topics:
 - **Nodejs image update** - expect to be in by the end of March. 
