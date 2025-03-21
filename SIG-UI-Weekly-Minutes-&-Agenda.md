@@ -1,12 +1,12 @@
 ## March 21th
 Agenda
 - **UIKit 7**
-  - Any news?
+  - Any news? (Still waiting for dependency update)
 - **Nodejs image update** 
-  - Any news?
+  - Any news? (Will update image to next node LTS release on the end of March)
 
 New tasks:
-- TODO
+- None
 
 Tasks progress:
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1026 - @flunt1k - in progress
