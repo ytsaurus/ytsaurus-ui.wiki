@@ -7,12 +7,15 @@ New tasks:
 - TODO
 
 Tasks progress:
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1026 - @flunt1k - in progress
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1033 - @vitshev - in progress
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1032 - @vrozaev - in progress
+
+Tasks for next 2 weeks: 
+The same ones
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1026 - @flunt1k
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1033 - @vitshev
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1032 - @vrozaev
-
-Tasks for next 2 weeks: 
-- TODO
 
 Other topics:
 - **Nodejs image update** - expect to be in by the end of March. 
