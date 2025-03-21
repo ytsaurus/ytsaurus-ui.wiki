@@ -1,7 +1,9 @@
 ## March 21th
 Agenda
 - **UIKit 7**
-  - Is there any ETA now?
+  - Any news?
+- **Nodejs image update** 
+  - Any news?
 
 New tasks:
 - TODO
@@ -18,7 +20,6 @@ The same ones
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1032 - @vrozaev
 
 Other topics:
-- **Nodejs image update** - expect to be in by the end of March. 
 - **App builder update** - there may be a problem with statoscope, so we're waiting for feedback for now.
 - [Quota changes limit (issue 640)](https://github.com/ytsaurus/ytsaurus-ui/issues/640) - discuss still in progress, looks like we need some group call about that, because there is no indication that we will finish discussion any time soon. (@ma-effremov will answer in the issue.) 
 
