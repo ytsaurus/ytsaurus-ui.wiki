@@ -1,3 +1,25 @@
+## April 4th
+Agenda
+- **UIKit 7**
+  - Any news? (Still waiting for dependency update)
+- **Nodejs image update** 
+  – done
+
+New tasks:
+- None
+
+Tasks progress:
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1026 - @flunt1k - in progress
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1033 - @vitshev - in progress
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1032 - @vrozaev - done
+
+Other topics:
+- **App builder update** - there may be a problem with statoscope, so we're waiting for feedback for now.
+- [Quota changes limit (issue 640)](https://github.com/ytsaurus/ytsaurus-ui/issues/640) - finally we decide what to do
+
+Last issue:
+– https://github.com/ytsaurus/ytsaurus-ui/issues/1033
+
 ## March 21th
 Agenda
 - **UIKit 7**
