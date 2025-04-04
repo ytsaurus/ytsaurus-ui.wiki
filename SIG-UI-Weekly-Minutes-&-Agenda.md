@@ -10,7 +10,7 @@ New tasks:
 
 Tasks progress:
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1026 - @flunt1k - in progress
-- https://github.com/ytsaurus/ytsaurus-ui/issues/1033 - @vitshev - in progress
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1033 - @vitshev - in review
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1032 - @vrozaev - done
 
 Other topics:
