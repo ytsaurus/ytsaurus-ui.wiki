@@ -11,6 +11,9 @@ Tasks progress:
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1126 - @vrozaev - todo
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1120 - @vrozaev - todo
 
+Last issue:
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1126
+
 ## April 4th
 Agenda
 - **UIKit 7**
