@@ -3,6 +3,8 @@
 Agenda
 - **UIKit 7**
   - Any news? (Still waiting for dependency update)
+- What the progress here https://github.com/ytsaurus/ytsaurus-ui/issues/1107#issuecomment-2886323591?
+- What the progress here https://github.com/ytsaurus/ytsaurus-ui/issues/1119#issuecomment-2886350816?
 
 ## April 4th
 Agenda
