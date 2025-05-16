@@ -1,3 +1,11 @@
+## May 16th
+
+Agenda
+- **UIKit 7**
+  - Any news? (Still waiting for dependency update)
+- **Nodejs image update** 
+  – done
+
 ## April 4th
 Agenda
 - **UIKit 7**
