@@ -6,6 +6,11 @@ Agenda
 - What the progress here https://github.com/ytsaurus/ytsaurus-ui/issues/1107#issuecomment-2886323591?
 - What the progress here https://github.com/ytsaurus/ytsaurus-ui/issues/1119#issuecomment-2886350816?
 
+Tasks progress:
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1026 - @flunt1k - in progress
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1126 - @vrozaev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1120 - @vrozaev
+
 ## April 4th
 Agenda
 - **UIKit 7**
