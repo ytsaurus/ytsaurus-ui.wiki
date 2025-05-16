@@ -3,13 +3,13 @@
 Agenda
 - **UIKit 7**
   - Any news? (Still waiting for dependency update)
-- What the progress here https://github.com/ytsaurus/ytsaurus-ui/issues/1107#issuecomment-2886323591?
-- What the progress here https://github.com/ytsaurus/ytsaurus-ui/issues/1119#issuecomment-2886350816?
+- @ma-efremoff what you decided about [Live preview description looks confusing when it's opened in navigation](https://github.com/ytsaurus/ytsaurus-ui/issues/1107#issuecomment-2886323591)?
+- @ma-efremoff what you decided about [Default Operations "My/Running" -> "My/All"](https://github.com/ytsaurus/ytsaurus-ui/issues/1119#issuecomment-2886350816)?
 
 Tasks progress:
 - https://github.com/ytsaurus/ytsaurus-ui/issues/1026 - @flunt1k - in progress
-- https://github.com/ytsaurus/ytsaurus-ui/issues/1126 - @vrozaev
-- https://github.com/ytsaurus/ytsaurus-ui/issues/1120 - @vrozaev
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1126 - @vrozaev - todo
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1120 - @vrozaev - todo
 
 ## April 4th
 Agenda
