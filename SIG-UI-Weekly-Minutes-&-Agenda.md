@@ -1,3 +1,16 @@
+## May 30th
+
+Agenda
+- **UIKit 7**
+  - Will start migration soon
+
+Tasks progress:
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1172 - @flunt1k - toto
+- <issue about file upload> - @vitshev - todo
+
+Last issue:
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1126
+
 ## May 16th
 
 Agenda
