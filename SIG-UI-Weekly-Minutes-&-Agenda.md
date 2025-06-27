@@ -1,3 +1,12 @@
+## June 27th
+Agenda
+- **UIKit 7**
+  - **Almost** ready to start
+
+Tasks progress:
+- https://github.com/ytsaurus/ytsaurus-ui/issues/1172 - @flunt1k - in progress
+- File upload by @vitshev - done
+
 ## May 30th
 
 Agenda
