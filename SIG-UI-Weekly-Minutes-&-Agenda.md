@@ -1,3 +1,11 @@
+## Jule 11th
+Agenda
+- **UIKit 7**
+  - **Almost** - by the and of August something will be started, so far update is blocked.
+
+https://github.com/ytsaurus/ytsaurus-ui/issues/1135 - vrozaev will research
+https://github.com/ytsaurus/ytsaurus-ui/issues/1197 - need to check this issue next time
+ 
 ## June 27th
 Agenda
 - **UIKit 7**
